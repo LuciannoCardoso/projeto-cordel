@@ -1,5 +1,20 @@
 @charset "UTF-8";
 
+@font-face {
+    font-family: 'Passion';
+    src: url(fontes/passion-one/Passion_One/PassionOne-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Sriracha';
+    src: url(fontes/sriracha/Sriracha/Sriracha-Regular.ttf);
+}
+
+:root{
+    --font1: Verdana, Geneva, Tahoma, sans-serif;
+    --font2: 'Passion', cursive;
+    --font3: 'Sriracha', cursive;
+}
 *{
     padding: 0;
     margin: 0;
@@ -7,6 +22,7 @@
 html, body{
     min-height: 100%;
     background-color: darkgray;
+    font-family: var(--font1);
 }
 header{
     background-color: black;
@@ -16,9 +32,12 @@ header{
 header h1{
     padding-top: 50px;
     font-variant: small-caps;
+    font-size: clamp(2.8rem, 6vw, 4rem);
+    font-family: var(--font2);
 }
 header p{
     padding-bottom: 50px;
+    font-size: clamp(1rem, 2.5vw, 1rem);
 }
 header a, footer a{
     color: white;
@@ -33,6 +52,11 @@ section{
     padding-bottom: 10vh;
     padding-left: 30px;
     line-height: 2em;
+    font-family: var(--font3);
+    font-size: clamp(1rem, 4vw, 1.9rem);
+}
+section p{
+    padding-bottom: 30px;
 }
 section.normal{
     background-color: white;
@@ -44,7 +68,21 @@ section.imagem{
 }
 section.imagem p{
     background-color: rgba(0, 0, 0, 0.295);
-    width: 400px;
+    display: inline-block;
+    padding: 5px;
+}
+section#img1{
+    background-image: url(imagens/background001.jpg);
+    background-position: right center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+section#img2{
+    background-image: url(imagens/background002.jpg);
+    background-position: right center;
+    background-size: cover;
+    background-attachment: fixed;
 }
 footer{
     background-color: black;
